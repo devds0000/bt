@@ -1,0 +1,15 @@
+{
+  "token": "",
+  "prefix": "$",
+  "guildId": "1479777065589936293",
+  "commandChannel": "1486316379652227132",
+  "videoChannel": "1479777066026274860",
+  "adminIds": ["1166496369775759405"],
+  "streamOpts": {
+    "width": 854,
+    "height": 480,
+    "fps": 24,
+    "bitrateKbps": 1500,
+    "videoCodec": "H264"
+  }
+}

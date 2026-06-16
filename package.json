@@ -1,0 +1,15 @@
+{
+  "name": "streambot",
+  "version": "1.0.0",
+  "description": "Bot para streamar filmes no Discord",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@dank074/discord-video-stream": "6.0.0",
+    "discord.js-selfbot-v13": "^3.7.1",
+    "yt-dlp-wrap": "^2.3.12"
+  }
+}
